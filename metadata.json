@@ -1,0 +1,6 @@
+{
+  "name": "TaomAI — Kaloriya va Ovqatlanma",
+  "description": "O‘zbek milliy va xalqaro taomlarni rasm hamda matn orqali tahlil qiluvchi aqlli kaloriya, makronutrient va suv nazorati ilovasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
